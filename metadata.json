@@ -1,0 +1,6 @@
+{
+  "name": "SHOPEZ",
+  "description": "Shop Smarter. Compare Better. A complete, production-grade e-commerce platform with product comparison, admin dashboard, and JWT authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
