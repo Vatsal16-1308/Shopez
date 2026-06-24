@@ -29,7 +29,7 @@ async function startServer() {
   app.use(cors());
   app.use(express.json());
 
-  // Setup initial admin user if no users exist
+  // demo credentials if no user exists
   const users = db.getUsers();
   if (users.length === 0) {
     users.push({
